@@ -1,29 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Jaumns — red pool signal">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Jaumns — Vice City nights</title><desc id="desc">A neon Miami-inspired skyline at sunset, with palm silhouettes, glowing sun and ocean reflections.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16060c"/><stop offset=".45" stop-color="#5e0d1c"/><stop offset="1" stop-color="#1a050d"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#ff3d59" stop-opacity=".7"/><stop offset="1" stop-color="#ff3d59" stop-opacity="0"/></radialGradient>
-  <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
-  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#ff8390" stroke-opacity=".09"/></pattern>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#17152f"/><stop offset=".48" stop-color="#54265f"/><stop offset=".78" stop-color="#f06b83"/><stop offset="1" stop-color="#ffb17a"/></linearGradient>
+  <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#1c4770"/><stop offset="1" stop-color="#071827"/></linearGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe6a1"/><stop offset="1" stop-color="#ff8e9f"/></linearGradient>
+  <linearGradient id="neon" x2="1"><stop stop-color="#55e6ff"/><stop offset=".52" stop-color="#ff79b8"/><stop offset="1" stop-color="#ffb36b"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+  <pattern id="stars" width="97" height="71" patternUnits="userSpaceOnUse"><circle cx="12" cy="17" r="1" fill="#fff" opacity=".6"/><circle cx="65" cy="48" r=".8" fill="#8feaff" opacity=".65"/><circle cx="88" cy="9" r=".7" fill="#fff" opacity=".5"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="390" rx="18"/></clipPath>
 </defs>
-<rect width="840" height="300" rx="16" fill="url(#bg)"/>
-<ellipse cx="660" cy="55" rx="220" ry="150" fill="url(#glow)" filter="url(#blur)"/>
-<rect width="840" height="300" rx="16" fill="url(#grid)"/>
+<g clip-path="url(#clip)">
+<rect width="1200" height="260" fill="url(#sky)"/><rect width="1200" height="260" fill="url(#stars)"/>
+<circle cx="880" cy="133" r="83" fill="#ff8eb5" opacity=".22" filter="url(#glow)"/>
+<circle cx="880" cy="133" r="66" fill="url(#sun)"/>
+<path d="M815 129H945M820 145H940M830 161H930M844 177H916" stroke="#6b3268" stroke-width="5" opacity=".45"/>
+<g fill="#101b36" opacity=".94">
+<path d="M0 190h72v70H0zM82 164h65v96H82zM157 184h76v76h-76zM245 142h72v118h-72zM325 177h66v83h-66zM402 154h82v106h-82zM497 185h55v75h-55zM568 132h82v128h-82zM662 169h58v91h-58zM731 151h78v109h-78zM825 185h70v75h-70zM911 161h60v99h-60zM984 180h75v80h-75zM1070 145h64v115h-64zM1144 174h56v86h-56z"/>
+</g>
+<g stroke="#55e6ff" stroke-width="2" opacity=".5"><path d="M101 181h8m16 0h8m-32 14h8m16 0h8M265 160h8m17 0h8m-33 17h8m17 0h8M589 151h8m17 0h8m-33 17h8m17 0h8M750 169h8m17 0h8m-33 17h8m17 0h8M1086 164h8m17 0h8m-33 17h8m17 0h8"/></g>
+<rect y="260" width="1200" height="130" fill="url(#sea)"/>
+<path d="M0 272c170-14 270 12 420 0s280-10 400 0 250 12 380-1" fill="none" stroke="#ff8eb5" stroke-width="2" opacity=".55"/>
 <g fill="none" stroke-linecap="round">
-  <path d="M-30 218 C110 158 180 268 326 204 S566 156 870 224" stroke="#ff5366" stroke-opacity=".78" stroke-width="3">
-    <animateTransform attributeName="transform" type="translate" values="0 0; -42 -9; 0 0" dur="7s" repeatCount="indefinite"/>
-  </path>
-  <path d="M-50 242 C94 183 190 292 344 230 S585 181 890 247" stroke="#ff9a8b" stroke-opacity=".55" stroke-width="2">
-    <animateTransform attributeName="transform" type="translate" values="0 0; 38 10; 0 0" dur="5.5s" repeatCount="indefinite"/>
-  </path>
-  <path d="M-20 180 C120 120 207 235 356 174 S594 126 874 190" stroke="#ffd36a" stroke-opacity=".35" stroke-width="1.5">
-    <animateTransform attributeName="transform" type="translate" values="0 0; -25 7; 0 0" dur="4.2s" repeatCount="indefinite"/>
-  </path>
+<path d="M720 280h320M770 292h260M840 305h180M680 319h420M760 334h250M820 350h170" stroke="#55e6ff" stroke-width="2" opacity=".38"/>
+<path d="M80 290h240M140 309h180M35 329h310M180 350h190" stroke="#ff79b8" stroke-width="2" opacity=".3"/>
 </g>
-<g font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" fill="#fff5f4">
-  <text x="42" y="62" font-size="12" letter-spacing="3" fill="#ffd36a">// GAME MODDING · SOFTWARE · NARRATIVE</text>
-  <text x="42" y="145" font-size="65" font-weight="700" letter-spacing="-3">JAUMNS</text>
-  <text x="46" y="176" font-size="16" fill="#ffb2ab">building worlds from the inside.</text>
-  <text x="42" y="262" font-size="11" letter-spacing="2" fill="#ff9a8b"></text>
-  
+<g fill="none" stroke="#071827" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110 290Q122 190 113 83M113 91Q55 42 30 67M113 91Q142 26 201 31M113 91Q82 20 76 13M113 91Q178 68 220 87M113 91Q105 42 130 8"/>
+<path d="M1090 290Q1076 183 1090 72M1090 80Q1031 31 1004 55M1090 80Q1120 17 1177 25M1090 80Q1057 10 1052 3M1090 80Q1154 54 1190 75"/>
 </g>
+<g fill="none" stroke="url(#neon)" stroke-width="2" opacity=".8"><path d="M0 376H1200"/><path d="M0 382H1200" opacity=".35"/></g>
+<text x="54" y="74" fill="#a6f3ff" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="5">SOFTWARE ENGINEERING  /  GAME MODDING  /  CREATIVE TOOLS</text>
+<text x="48" y="166" fill="#fff7fb" font-family="Segoe UI,Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="2">JAUMNS</text>
+<text x="54" y="202" fill="#d8eaff" font-family="Segoe UI,Arial,sans-serif" font-size="20" letter-spacing="2">BUILDING SYSTEMS. SHAPING EXPERIENCES.</text>
+<rect x="52" y="225" width="270" height="3" rx="2" fill="url(#neon)"/>
+<circle cx="345" cy="226.5" r="4" fill="#55e6ff"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+</g>
+<style>@media(prefers-reduced-motion:reduce){animate{display:none}}</style>
 </svg>
